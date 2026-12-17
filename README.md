@@ -4,7 +4,7 @@ Welcome to my personal portfolio website! 🎯
 Explore my projects, blogs, and experience in **Cloud, DevOps, Full Stack Development, and AI Security Research**.
 
 ## 🌐 Live Website  
-🔗 **[Visit Portfolio](https://ayushsharma.site/)**  
+🔗 **[Visit Portfolio](https://portfolio.ayushsharma.site/)**
 
 ## 📌 About Me  
 I am a **Cloud & DevOps enthusiast** with expertise in:  
@@ -20,14 +20,14 @@ I am a **Cloud & DevOps enthusiast** with expertise in:
 - **Version Control & CI/CD:** GitHub Actions, Jenkins  
 
 ## 🚀 Featured Projects  
-### 🔹 [SeaGuardian - Marine Pollution Detection](https://seaguardian.binit.site/)  
+### 🔹 [SeaGuardian - Marine Pollution Detection](https://sea--guardian.vercel.app/)
 🔹 AI-driven solution for real-time sea pollution monitoring.  
 
-### 🔹 [Binit - Waste Management Platform](https://binit.site)  
+### 🔹 [Binit - Waste Management Platform](https://binit-1.vercel.app/)
 🔹 Admin dashboard for NGO waste management with MongoDB backend.  
-🔹 **Admin Panel:** [Binit Admin](https://admin.binit.site)  
+🔹 **Admin Panel:** [Binit Admin](https://binit-admin.vercel.app/)
 
-### 🔹 [Medicure - AI-based Chest X-ray Analysis](https://medical-report-analysis-ljz8.onrender.com)  
+### 🔹 [Medicure - AI-based Chest X-ray Analysis](https://medicure-ashen.vercel.app/)
 🔹 ML-powered tool for disease detection from X-rays.  
 
 ### 🔹 [Admin Dashboard Panel](https://admin-dashboard-frontend-6cec.onrender.com/)  
